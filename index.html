@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="STROY DOM — ремонт под ключ. Свяжитесь с нами через WhatsApp, Instagram или TikTok.">
+  <title>STROY DOM — Ремонт под ключ</title>
+  <style>
+    :root {
+      --bg: #101010;
+      --panel: #191919;
+      --gold: #d7b66d;
+      --gold-light: #f2d99b;
+      --text: #f7f4ed;
+      --muted: #b8b2a6;
+    }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; background: var(--bg); }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh;
+      display: grid; place-items: center;
+      padding: max(22px, env(safe-area-inset-top)) 18px max(22px, env(safe-area-inset-bottom));
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(215,182,109,.16), transparent 42%),
+        linear-gradient(145deg, #171717, #090909 70%);
+    }
+    .card {
+      width: min(100%, 430px);
+      position: relative; overflow: hidden;
+      padding: 36px 25px 25px;
+      border: 1px solid rgba(215,182,109,.48);
+      border-radius: 25px;
+      background: linear-gradient(160deg, rgba(34,34,34,.98), rgba(17,17,17,.98));
+      box-shadow: 0 24px 80px rgba(0,0,0,.48), inset 0 1px rgba(255,255,255,.04);
+      text-align: center;
+    }
+    .card:before {
+      content: ""; position: absolute; inset: 9px;
+      border: 1px solid rgba(215,182,109,.14); border-radius: 18px;
+      pointer-events: none;
+    }
+    .brand-mark {
+      width: 82px; height: 70px; margin: 0 auto 14px;
+      color: var(--gold); display: block;
+    }
+    h1 {
+      margin: 0; font-size: clamp(30px, 8vw, 39px);
+      letter-spacing: .15em; font-weight: 800; color: var(--gold-light);
+    }
+    .subtitle {
+      margin: 12px 0 8px; font-size: 14px; font-weight: 700;
+      letter-spacing: .19em; color: var(--text);
+    }
+    .tagline {
+      margin: 0 auto 28px; max-width: 270px;
+      color: var(--muted); font-size: 12px; line-height: 1.6;
+      letter-spacing: .08em;
+    }
+    .section-label {
+      margin: 0 0 13px; color: var(--gold);
+      text-transform: uppercase; letter-spacing: .16em;
+      font-size: 10px; font-weight: 700;
+    }
+    .links { display: grid; gap: 11px; }
+    .link {
+      min-height: 56px; display: flex; align-items: center; justify-content: center;
+      gap: 12px; padding: 14px 18px; border-radius: 13px;
+      border: 1px solid rgba(215,182,109,.66);
+      color: var(--text); text-decoration: none; font-size: 15px; font-weight: 650;
+      background: linear-gradient(110deg, rgba(215,182,109,.13), rgba(255,255,255,.025));
+      transition: transform .15s ease, background .15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .link:active { transform: scale(.985); background: rgba(215,182,109,.22); }
+    .link.primary {
+      color: #17130b; border-color: var(--gold-light);
+      background: linear-gradient(110deg, #f0d99d, #c49a4e);
+      box-shadow: 0 8px 22px rgba(196,154,78,.18);
+    }
+    .icon { width: 21px; height: 21px; flex: 0 0 21px; }
+    .footer {
+      margin: 27px 0 0; padding-top: 17px;
+      border-top: 1px solid rgba(215,182,109,.18);
+      color: #8f897e; font-size: 10px; letter-spacing: .18em;
+    }
+    @media (min-width: 700px) {
+      .card { padding: 42px 34px 29px; }
+      .link:hover { transform: translateY(-2px); background-color: rgba(215,182,109,.12); }
+      .link.primary:hover { background: linear-gradient(110deg, #f6e3b2, #d0a75b); }
+    }
+    @media (prefers-reduced-motion: reduce) { .link { transition: none; } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <svg class="brand-mark" viewBox="0 0 100 82" fill="none" aria-hidden="true">
+      <path d="M9 38 50 7l41 31" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M20 34v39h60V34M40 73V49h20v24" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M34 40h32" stroke="currentColor" stroke-width="2" opacity=".65"/>
+    </svg>
+    <h1>STROY DOM</h1>
+    <p class="subtitle">РЕМОНТ ПОД КЛЮЧ</p>
+    <p class="tagline">Надёжный подход. Аккуратная работа. Результат, которым можно гордиться.</p>
+
+    <p class="section-label">Свяжитесь с нами</p>
+    <nav class="links" aria-label="Контакты STROY DOM">
+      <a class="link primary" href="https://wa.me/77758444907" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11.5a8.3 8.3 0 0 1-12.3 7.3L4 20l1.2-3.5A8.3 8.3 0 1 1 20 11.5Z"/><path d="M8.8 8.2c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .6.5.9 1.2 1.5 2.1 2 .2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.7-.1l1.7.8c.3.1.4.3.4.5 0 .4-.2 1.2-.7 1.6-.5.5-1.2.7-2 .5-1-.2-2.3-.8-3.7-2-1.1-1-2-2.3-2.3-3.2-.3-.9 0-1.7.4-2.1Z"/></svg>
+        Написать в WhatsApp
+      </a>
+      <a class="link" href="https://www.instagram.com/stroydom1_?gwpx=czF3dGR4bDJsZXIx" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+        Instagram
+      </a>
+      <a class="link" href="https://www.tiktok.com/@stroydom3?_r=1&amp;_t=ZS-9Beay6ZFNNY" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-3.5-4.1"/><path d="M14 3c.6 3.1 2.4 4.8 5.5 5"/></svg>
+        TikTok
+      </a>
+    </nav>
+    <p class="footer">STROY DOM · РЕМОНТ ПОД КЛЮЧ</p>
+  </main>
+</body>
+</html>
